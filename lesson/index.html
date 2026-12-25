@@ -719,6 +719,36 @@ body{background:var(--lin),#BFE2F6;font-size:16px}
 @media(min-width:900px){.day-card{margin-inline:10px}}
 .plpre .awning,.plpre .stall,.plpre .hero-art .phone,.plpre .float{visibility:hidden}
 /* == end == */
+/* edges:start */
+/* the dialogue and the shopping list are read whole: the phone grows with its text, hidden bubbles keep their place */
+.mk .phone,.packbox .phone{aspect-ratio:auto;min-height:calc(var(--pw)*19.2/9)}
+.mk .phone{--pw:min(330px,100vw - 62px)}
+.mk .phone,.packbox .phone{display:flex;flex-direction:column;border-radius:46px;padding:10px}
+.mk .scr,.packbox .scr{flex:1;height:auto;border-radius:37px}
+.mk .sb,.packbox .sb{padding:12px 22px 4px}.mk .isl,.packbox .isl{top:10px;height:24px;width:92px}
+.chat,.list-app{font-size:14.5px}.chat small,.li small,.la-h small,.ch-h small{font-size:13px}.bub b{font-size:15px}
+.ch-h,.ch-l{padding-inline:12px}.la-h{padding:12px 16px 10px}.la-l{padding:8px 12px 18px;overflow:visible}
+.ch-l,.la-l{overflow:visible;flex:1 0 auto}.ch-l{justify-content:flex-start;padding-bottom:20px}
+.bub.hide{display:block;visibility:hidden}
+.typing.show{margin-bottom:-27px;z-index:1}
+.cart em{font-size:12px}
+.split>*,.mk>*,.sec-head>*{min-width:0}
+@media (min-width:900px){.dan{align-self:center}}
+@media (max-width:359px){
+  .vb{padding:10px 8px;gap:8px}.vb i{width:32px;height:32px;font-size:21px}.vb b{font-size:16px}.vb small{font-size:13.5px}
+  .board{padding-inline:15px}
+  .lead{overflow-wrap:break-word;hyphens:auto}
+}
+@media (max-width:639px){.pk:last-child:nth-child(odd){grid-column:1/-1}}
+@media (max-width:359px){.mk .isl,.packbox .isl{width:78px}}
+@media (min-width:900px){.packbox{align-items:center}}
+.bk{min-width:0}
+@media (max-width:359px){
+  .baskets{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.sorter{padding-inline:7px}.bk{padding:8px 4px}.bk-l span{padding:5px 1px;font-size:13px;letter-spacing:-.02em}.bk-h{padding:8px 7px}
+  .cards{gap:10px 8px}.wc{padding-inline:8px}.wc .ru{font-size:15px;letter-spacing:-.01em;hyphens:auto}.wc .tr{font-size:13.5px;letter-spacing:-.03em}
+}
+@media (max-width:399px){.bk-l span{padding-inline:2px;letter-spacing:-.01em}.bk{padding-inline:5px}}
+/* edges:end */
 </style>
 </head>
 <body>
